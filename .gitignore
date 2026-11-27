@@ -1,0 +1,23 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+*/build/
+/captures/
+.cxx/
+.kotlin/
+
+# Signing & Secrets
+*.jks
+*.keystore
+signing.properties
+keystore.properties
+google-services.json
+.env
+*.env
+
+# Scratch
+/design/stitch/raw/

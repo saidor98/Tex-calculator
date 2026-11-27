@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TEX Calculator</string>
+    <string name="app_tagline">Global Precision Tax Engine</string>
+    <string name="initializing_rules">Initializing verified tax rule packs…</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calculators">Calculators</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding & Language -->
+    <string name="onboarding_step">Step %1$d of %2$d</string>
+    <string name="skip">Skip</string>
+    <string name="get_started">Get Started</string>
+    <string name="continue_label">Continue</string>
+    <string name="onboarding_title_1">Official Rules. Exact Numbers.</string>
+    <string name="onboarding_body_1">Calculate Personal Income Tax, VAT, GST, Corporate, Sales and Withholding Tax offline using verified NBR Bangladesh and international rule packs.</string>
+    <string name="onboarding_title_2">Zero Floating-Point Drift</string>
+    <string name="onboarding_body_2">Every slab, rebate, surcharge, and currency rounding uses exact decimal math with full rule-version provenance.</string>
+    <string name="onboarding_title_3">Local-First Privacy</string>
+    <string name="onboarding_body_3">Your income and tax figures never leave your device. Export clean PDFs, CSVs, and print-ready summaries anytime.</string>
+    <string name="choose_language_title">Choose Your Language</string>
+    <string name="language_en_desc">International &amp; Bangladesh English UI, tabular numerals</string>
+    <string name="language_bn_desc">সম্পূর্ণ বাংলা ইন্টারফেস, স্থানীয় সংখ্যা ও মুদ্রা বিন্যাস</string>
+
+    <!-- Country & Tax Year -->
+    <string name="select_jurisdiction">Select Jurisdiction</string>
+    <string name="search_country_hint">Search country, code, or currency…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_verified">Verified Only</string>
+    <string name="verified_badge">Verified</string>
+    <string name="pending_badge">Pending Verification</string>
+    <string name="unverified_badge">Not Yet Verified</string>
+    <string name="archived_badge">Verified Archive</string>
+    <string name="unsupported_country_msg">Tax rules are not yet verified for this country.</string>
+    <string name="switch_to_verified">Switch to Verified Jurisdiction (BD)</string>
+    <string name="confirm_jurisdiction">Confirm Jurisdiction</string>
+    <string name="select_tax_year">Select Tax Year</string>
+    <string name="apply_tax_year">Apply Tax Year</string>
+    <string name="tax_year_ay_label">Assessment Year %1$s (Income Year %2$s)</string>
+    <string name="tax_year_history_note">Historical calculations remain pinned to their exact rule version and never change silently.</string>
+
+    <!-- Dashboard & Categories -->
+    <string name="search_calculators_hint">Search tax calculators…</string>
+    <string name="verified_rules_active">NBR Verified Rules Active</string>
+    <string name="offline_ready_status">Offline Ready • Rule %1$s</string>
+    <string name="new_income_tax_cta">New Income Tax Estimate</string>
+    <string name="tax_calculators_section">Tax Calculators</string>
+    <string name="all_categories_title">All Tax Calculators</string>
+    <string name="view_all">View All</string>
+    <string name="recent_calculations">Recent Calculations</string>
+    <string name="saved_calculations">Saved Calculations</string>
+    <string name="view_history">View History</string>
+    <string name="no_recent_calculations">No calculations recorded yet. Start with any tax calculator above.</string>
+
+    <!-- Calculator Names -->
+    <string name="calc_personal_income">Personal Income Tax</string>
+    <string name="calc_personal_income_desc">Progressive slabs, Sec 78 rebate &amp; surcharge</string>
+    <string name="calc_vat">VAT Calculator</string>
+    <string name="calc_vat_desc" formatted="false">15% standard, reduced tiers &amp; supplementary duty</string>
+    <string name="calc_gst">GST Calculator</string>
+    <string name="calc_gst_desc">Add or extract GST with custom / jurisdiction rates</string>
+    <string name="calc_inclusive_exclusive">Tax-Inclusive / Exclusive</string>
+    <string name="calc_inclusive_exclusive_desc">Convert net and gross amounts precisely</string>
+    <string name="calc_business">Business / Corporate Tax</string>
+    <string name="calc_business_desc" formatted="false">Company rates, bank compliance &amp; 0.6% min tax</string>
+    <string name="calc_sales_tax">Sales Tax Calculator</string>
+    <string name="calc_sales_tax_desc">Base sales tax + optional local surtax</string>
+    <string name="calc_withholding">Withholding Tax (TDS / VDS)</string>
+    <string name="calc_withholding_desc">Section TDS &amp; VDS vendor treasury deductions</string>
+
+    <!-- Personal Income Tax Input & Result -->
+    <string name="taxpayer_category">Taxpayer Category</string>
+    <string name="cat_general">General</string>
+    <string name="cat_woman_senior">Woman / Senior (65+)</string>
+    <string name="cat_disabled_third">Disabled / Third Gender</string>
+    <string name="cat_freedom_fighter">Gazetted Freedom Fighter</string>
+    <string name="period_annual">Annual</string>
+    <string name="period_monthly">Monthly</string>
+    <string name="income_sources">Income Sources</string>
+    <string name="salary_income">Salary Income</string>
+    <string name="business_income">Business / Profession Income</string>
+    <string name="rental_income">Rental / House Property Income</string>
+    <string name="other_income">Other Taxable Income</string>
+    <string name="deductions_exemptions">Deductions, Exemptions &amp; Credits</string>
+    <string name="apply_salary_exemption">Apply 1/3rd Salary Exemption (Statutory Cap)</string>
+    <string name="custom_exemptions">Additional Verified Exemptions</string>
+    <string name="eligible_investments">Eligible Investments (Sec 78 Rebate)</string>
+    <string name="tds_advance_paid">TDS / Advance Tax Paid</string>
+    <string name="additional_info">Additional Assessment Info</string>
+    <string name="net_wealth">Declared Net Wealth (Surcharge Check)</string>
+    <string name="disabled_dependent">Parent/Guardian of Person with Disability (+50k)</string>
+    <string name="new_taxpayer">New Taxpayer (BDT 1,000 Min Tax)</string>
+    <string name="multiple_vehicles_property">Multiple Motor Vehicles or &gt;8,000 sq ft Property</string>
+    <string name="calculate_income_tax">Calculate Income Tax</string>
+    <string name="reset_fields">Reset</string>
+    <string name="income_tax_summary">Income Tax Summary</string>
+    <string name="estimated_annual_tax">Estimated Annual Tax Payable</string>
+    <string name="monthly_estimate_label">Monthly Estimate: %1$s</string>
+    <string name="effective_rate">Effective Rate</string>
+    <string name="marginal_rate">Marginal Rate</string>
+    <string name="total_annual_income">Total Annual Income</string>
+    <string name="statutory_exemptions">Statutory Exemptions</string>
+    <string name="taxable_income">Taxable Income</string>
+    <string name="tax_free_threshold">Tax-Free Threshold</string>
+    <string name="gross_slab_tax">Gross Slab Tax</string>
+    <string name="investment_rebate">Investment Tax Rebate / Credit</string>
+    <string name="wealth_surcharge">Wealth Surcharge</string>
+    <string name="min_tax_applied">Minimum Tax Floor Applied</string>
+    <string name="tax_already_paid">TDS &amp; Advance Tax Paid</string>
+    <string name="refundable_tax">Refundable Excess</string>
+    <string name="view_bracket_breakdown">View Bracket Breakdown</string>
+    <string name="tax_bracket_breakdown">Tax Bracket Breakdown</string>
+    <string name="save_calculation">Save</string>
+    <string name="saved_label">Saved</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="print_summary">Print</string>
+    <string name="share_summary">Share</string>
+    <string name="view_rule_details">View Rule Details</string>
+
+    <!-- VAT / GST / Inclusive / Business / Sales / Withholding -->
+    <string name="mode_add_tax">Add Tax (Exclusive)</string>
+    <string name="mode_remove_tax">Remove Tax (Inclusive)</string>
+    <string name="base_amount">Amount</string>
+    <string name="tax_rate_percent">Tax Rate (%)</string>
+    <string name="custom_rate_percent">Custom Rate (%)</string>
+    <string name="supplementary_duty_percent">Supplementary Duty SD (%)</string>
+    <string name="local_surtax_percent">Local Surtax (%)</string>
+    <string name="net_amount">Net Amount</string>
+    <string name="tax_amount">Tax Amount</string>
+    <string name="gross_amount">Gross Amount</string>
+    <string name="calculate_now">Calculate</string>
+    <string name="gst_bd_notice">GST is not a domestic Bangladesh tax (BD uses VAT). Enter a custom GST rate or select an international rate preset.</string>
+    <string name="sales_tax_notice">Sales Tax runs in Custom Rate Mode until country/state rule packs are verified.</string>
+    <string name="entity_type">Entity Type</string>
+    <string name="bank_channel_toggle">All receipts &amp; expenses via banking channels</string>
+    <string name="annual_turnover">Annual Gross Turnover / Receipts</string>
+    <string name="allowable_expenses">Allowable Business Expenses</string>
+    <string name="net_profit_override">Net Profit Override (Optional)</string>
+    <string name="advance_corporate_tax">Advance Corporate Tax Paid</string>
+    <string name="withholding_category">Payment Category</string>
+    <string name="apply_tds">Apply TDS (Income Tax)</string>
+    <string name="apply_vds">Apply VDS (VAT)</string>
+    <string name="tds_rate_percent">TDS Rate (%)</string>
+    <string name="vds_rate_percent">VDS Rate (%)</string>
+    <string name="valid_tin_psr">Vendor has valid TIN &amp; PSR</string>
+    <string name="no_tin_warning" formatted="false">Without TIN/PSR, TDS increases by 50% per Income Tax Act 2023.</string>
+    <string name="gross_invoice_amount">Gross Invoice Amount</string>
+    <string name="net_payable_vendor">Net Payable to Vendor</string>
+    <string name="treasury_deposit">Total Treasury Withholding</string>
+
+    <!-- History & Details -->
+    <string name="search_history_hint">Search title, tax type, or rule version…</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="clear_history">Clear All</string>
+    <string name="clear_history_confirm_title">Clear Calculation History?</string>
+    <string name="clear_history_confirm_msg">This will permanently remove all recorded calculations from this device.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="rename">Rename</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="recalculate">Recalculate</string>
+    <string name="delete">Delete</string>
+    <string name="calculation_details">Calculation Details</string>
+    <string name="tax_rule_details">Tax Rule Details</string>
+    <string name="check_rule_updates">Check Updates</string>
+    <string name="rollback_version">Activate / Rollback</string>
+
+    <!-- Settings / About / Privacy -->
+    <string name="language_setting">Language</string>
+    <string name="theme_setting">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="number_format_setting">Number Format</string>
+    <string name="format_south_asian">South Asian (12,50,000)</string>
+    <string name="format_international">International (1,250,000)</string>
+    <string name="default_country_setting">Default Country</string>
+    <string name="default_tax_year_setting">Default Tax Year</string>
+    <string name="default_currency_setting">Default Currency</string>
+    <string name="about_title">About TEX Calculator</string>
+    <string name="privacy_disclaimer_title">Privacy &amp; Disclaimer</string>
+    <string name="invalid_number_error">Enter a valid non-negative number.</string>
+    <string name="invalid_rate_error" formatted="false">Rate must be between 0% and 100%.</string>
+    <string name="acknowledge_return">Acknowledge &amp; Return</string>
+</resources>

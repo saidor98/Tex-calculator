@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">টেক্স ক্যালকুলেটর</string>
+    <string name="app_tagline">গ্লোবাল প্রিসিশন ট্যাক্স ইঞ্জিন</string>
+    <string name="initializing_rules">যাচাইকৃত কর নিয়মাবলি প্রস্তুত হচ্ছে…</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_calculators">ক্যালকুলেটর</string>
+    <string name="nav_history">ইতিহাস</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Onboarding & Language -->
+    <string name="onboarding_step">ধাপ %1$d / %2$d</string>
+    <string name="skip">এড়িয়ে যান</string>
+    <string name="get_started">শুরু করুন</string>
+    <string name="continue_label">চালিয়ে যান</string>
+    <string name="onboarding_title_1">সরকারি নিয়ম, নির্ভুল হিসাব</string>
+    <string name="onboarding_body_1">বাংলাদেশ এনবিআর ও যাচাইকৃত নিয়ম অনুযায়ী ব্যক্তিগত আয়কর, ভ্যাট, জিএসটি, কর্পোরেট, বিক্রয় ও উৎসে কর অফলাইনে হিসাব করুন।</string>
+    <string name="onboarding_title_2">শতভাগ দশমিক নির্ভুলতা</string>
+    <string name="onboarding_body_2">প্রতিটি স্ল্যাব, রেয়াত, সারচার্জ ও মুদ্রা রাউন্ডিং সঠিক বিগডেসিমেল গণনায় এবং নির্দিষ্ট নিয়ম-ভার্সনসহ সংরক্ষিত হয়।</string>
+    <string name="onboarding_title_3">সম্পূর্ণ স্থানীয় ও গোপনীয়</string>
+    <string name="onboarding_body_3">আপনার আয় বা করের তথ্য ডিভাইসের বাইরে পাঠানো হয় না। যেকোনো সময় পিডিএফ, সিএসভি ও প্রিন্ট-উপযোগী সারাংশ রপ্তানি করুন।</string>
+    <string name="choose_language_title">আপনার ভাষা নির্বাচন করুন</string>
+    <string name="language_en_desc">আন্তর্জাতিক ও বাংলাদেশ ইংরেজি ইন্টারফেস</string>
+    <string name="language_bn_desc">সম্পূর্ণ বাংলা ইন্টারফেস, স্থানীয় সংখ্যা ও মুদ্রা বিন্যাস</string>
+
+    <!-- Country & Tax Year -->
+    <string name="select_jurisdiction">দেশ ও অধিক্ষেত্র নির্বাচন</string>
+    <string name="search_country_hint">দেশ, কোড বা মুদ্রা খুঁজুন…</string>
+    <string name="filter_all">সকল</string>
+    <string name="filter_verified">শুধুমাত্র যাচাইকৃত</string>
+    <string name="verified_badge">যাচাইকৃত</string>
+    <string name="pending_badge">যাচাই প্রক্রিয়াধীন</string>
+    <string name="unverified_badge">এখনও যাচাই হয়নি</string>
+    <string name="archived_badge">যাচাইকৃত আর্কাইভ</string>
+    <string name="unsupported_country_msg">এই দেশের করের নিয়ম এখনও যাচাই করা হয়নি।</string>
+    <string name="switch_to_verified">যাচাইকৃত দেশে যান (বাংলাদেশ)</string>
+    <string name="confirm_jurisdiction">দেশ নিশ্চিত করুন</string>
+    <string name="select_tax_year">করবর্ষ নির্বাচন করুন</string>
+    <string name="apply_tax_year">করবর্ষ প্রয়োগ করুন</string>
+    <string name="tax_year_ay_label">করবর্ষ %1$s (আয়বর্ষ %2$s)</string>
+    <string name="tax_year_history_note">পূর্ববর্তী হিসাবসমূহ তাদের নিজ নিজ নিয়ম-ভার্সনের সাথে সংযুক্ত থাকে এবং নিয়ম আপডেট হলেও পরিবর্তিত হয় না।</string>
+
+    <!-- Dashboard & Categories -->
+    <string name="search_calculators_hint">কর ক্যালকুলেটর খুঁজুন…</string>
+    <string name="verified_rules_active">এনবিআর যাচাইকৃত নিয়ম সক্রিয়</string>
+    <string name="offline_ready_status">অফলাইন প্রস্তুত • নিয়ম %1$s</string>
+    <string name="new_income_tax_cta">নতুন আয়কর হিসাব</string>
+    <string name="tax_calculators_section">কর ক্যালকুলেটর সমূহ</string>
+    <string name="all_categories_title">সকল কর ক্যালকুলেটর</string>
+    <string name="view_all">সব দেখুন</string>
+    <string name="recent_calculations">সাম্প্রতিক হিসাব</string>
+    <string name="saved_calculations">সংরক্ষিত হিসাব</string>
+    <string name="view_history">ইতিহাস দেখুন</string>
+    <string name="no_recent_calculations">এখনও কোনো হিসাব সংরক্ষিত নেই। উপরের যেকোনো ক্যালকুলেটর দিয়ে শুরু করুন।</string>
+
+    <!-- Calculator Names -->
+    <string name="calc_personal_income">ব্যক্তিগত আয়কর</string>
+    <string name="calc_personal_income_desc">প্রগতিশীল স্ল্যাব, ধারা ৭৮ রেয়াত ও সারচার্জ</string>
+    <string name="calc_vat">ভ্যাট (VAT) ক্যালকুলেটর</string>
+    <string name="calc_vat_desc" formatted="false">১৫% আদর্শ হার, হ্রাসকৃত স্তর ও সম্পূরক শুল্ক</string>
+    <string name="calc_gst">জিএসটি (GST) ক্যালকুলেটর</string>
+    <string name="calc_gst_desc">কাস্টম বা আন্তর্জাতিক হারে জিএসটি যোগ ও বিয়োগ</string>
+    <string name="calc_inclusive_exclusive">কর-অন্তর্ভুক্ত / বহির্ভূত</string>
+    <string name="calc_inclusive_exclusive_desc">নিট ও গ্রস মূল্যের নির্ভুল রূপান্তর</string>
+    <string name="calc_business">ব্যবসায়িক / কর্পোরেট কর</string>
+    <string name="calc_business_desc" formatted="false">কোম্পানি হার, ব্যাংক চ্যানেল ও ০.৬% ন্যূনতম কর</string>
+    <string name="calc_sales_tax">বিক্রয় কর (Sales Tax)</string>
+    <string name="calc_sales_tax_desc">মূল বিক্রয় কর ও ঐচ্ছিক স্থানীয় সারট্যাক্স</string>
+    <string name="calc_withholding">উৎসে কর (TDS / VDS)</string>
+    <string name="calc_withholding_desc">ধারাভিত্তিক উৎসে আয়কর ও ভ্যাট কর্তন</string>
+
+    <!-- Personal Income Tax Input & Result -->
+    <string name="taxpayer_category">করদাতার শ্রেণি</string>
+    <string name="cat_general">সাধারণ</string>
+    <string name="cat_woman_senior">নারী / প্রবীণ (৬৫+)</string>
+    <string name="cat_disabled_third">প্রতিবন্ধী / তৃতীয় লিঙ্গ</string>
+    <string name="cat_freedom_fighter">গেজেটভুক্ত যুদ্ধাহত মুক্তিযোদ্ধা</string>
+    <string name="period_annual">বার্ষিক</string>
+    <string name="period_monthly">মাসিক</string>
+    <string name="income_sources">আয়ের উৎসসমূহ</string>
+    <string name="salary_income">বেতন খাতে আয়</string>
+    <string name="business_income">ব্যবসা বা পেশা থেকে আয়</string>
+    <string name="rental_income">গৃহসম্পত্তি / ভাড়া আয়</string>
+    <string name="other_income">অন্যান্য করযোগ্য আয়</string>
+    <string name="deductions_exemptions">অব্যাহতি, বাদ ও বিনিয়োগ রেয়াত</string>
+    <string name="apply_salary_exemption">বেতন আয়ের ১/৩ অংশ অব্যাহতি প্রয়োগ করুন</string>
+    <string name="custom_exemptions">অতিরিক্ত অনুমোদিত অব্যাহতি</string>
+    <string name="eligible_investments">অনুমোদিত বিনিয়োগ (ধারা ৭৮ রেয়াত)</string>
+    <string name="tds_advance_paid">উৎসে ও অগ্রিম প্রদত্ত কর</string>
+    <string name="additional_info">অতিরিক্ত মূল্যায়ন তথ্য</string>
+    <string name="net_wealth">ঘোষিত নিট সম্পদ (সারচার্জ যাচাই)</string>
+    <string name="disabled_dependent">প্রতিবন্ধী ব্যক্তির পিতা-মাতা/অভিভাবক (+৫০ হাজার)</string>
+    <string name="new_taxpayer">নতুন করদাতা (ন্যূনতম কর ১,০০০ টাকা)</string>
+    <string name="multiple_vehicles_property">একাধিক মোটরযান বা ৮,০০০+ বর্গফুট আবাসিক সম্পত্তি</string>
+    <string name="calculate_income_tax">আয়কর হিসাব করুন</string>
+    <string name="reset_fields">রিসেট</string>
+    <string name="income_tax_summary">আয়কর সারসংক্ষেপ</string>
+    <string name="estimated_annual_tax">আনুমানিক বার্ষিক প্রদেয় কর</string>
+    <string name="monthly_estimate_label">মাসিক আনুমানিক: %1$s</string>
+    <string name="effective_rate">কার্যকর কর হার</string>
+    <string name="marginal_rate">প্রান্তিক কর হার</string>
+    <string name="total_annual_income">মোট বার্ষিক আয়</string>
+    <string name="statutory_exemptions">বিধিবদ্ধ কর অব্যাহতি</string>
+    <string name="taxable_income">করযোগ্য আয়</string>
+    <string name="tax_free_threshold">করমুক্ত আয় সীমা</string>
+    <string name="gross_slab_tax">মোট স্ল্যাব কর</string>
+    <string name="investment_rebate">বিনিয়োগ কর রেয়াত</string>
+    <string name="wealth_surcharge">সম্পদ সারচার্জ</string>
+    <string name="min_tax_applied">ন্যূনতম কর প্রযোজ্য হয়েছে</string>
+    <string name="tax_already_paid">উৎসে ও অগ্রিম প্রদত্ত কর</string>
+    <string name="refundable_tax">ফেরতযোগ্য অতিরিক্ত কর</string>
+    <string name="view_bracket_breakdown">স্ল্যাব বিভাজন দেখুন</string>
+    <string name="tax_bracket_breakdown">কর স্ল্যাব বিভাজন</string>
+    <string name="save_calculation">সংরক্ষণ</string>
+    <string name="saved_label">সংরক্ষিত</string>
+    <string name="export_pdf">পিডিএফ রপ্তানি</string>
+    <string name="print_summary">প্রিন্ট</string>
+    <string name="share_summary">শেয়ার</string>
+    <string name="view_rule_details">নিয়মের বিস্তারিত</string>
+
+    <!-- VAT / GST / Inclusive / Business / Sales / Withholding -->
+    <string name="mode_add_tax">কর যোগ করুন (এক্সক্লুসিভ)</string>
+    <string name="mode_remove_tax">কর বাদ দিন (ইনক্লুসিভ)</string>
+    <string name="base_amount">পরিমাণ</string>
+    <string name="tax_rate_percent">কর হার (%)</string>
+    <string name="custom_rate_percent">কাস্টম হার (%)</string>
+    <string name="supplementary_duty_percent">সম্পূরক শুল্ক এসডি (%)</string>
+    <string name="local_surtax_percent">স্থানীয় সারট্যাক্স (%)</string>
+    <string name="net_amount">নিট মূল্য</string>
+    <string name="tax_amount">করের পরিমাণ</string>
+    <string name="gross_amount">মোট মূল্য (গ্রস)</string>
+    <string name="calculate_now">হিসাব করুন</string>
+    <string name="gst_bd_notice">বাংলাদেশে অভ্যন্তরীণ কর হিসেবে জিএসটি নেই (ভ্যাট প্রযোজ্য)। কাস্টম জিএসটি হার দিন অথবা প্রিসেট ব্যবহার করুন।</string>
+    <string name="sales_tax_notice">যাচাইকৃত দেশ/রাজ্য প্যাক যুক্ত না হওয়া পর্যন্ত বিক্রয় কর কাস্টম হারে চলে।</string>
+    <string name="entity_type">প্রতিষ্ঠানের ধরন</string>
+    <string name="bank_channel_toggle">সকল আয় ও ব্যয় ব্যাংক চ্যানেলের মাধ্যমে সম্পন্ন</string>
+    <string name="annual_turnover">বার্ষিক মোট টার্নওভার / প্রাপ্তি</string>
+    <string name="allowable_expenses">অনুমোদিত ব্যবসায়িক ব্যয়</string>
+    <string name="net_profit_override">নিট মুনাফা (ঐচ্ছিক)</string>
+    <string name="advance_corporate_tax">অগ্রিম কর্পোরেট কর প্রদত্ত</string>
+    <string name="withholding_category">পরিশোধের ধরন</string>
+    <string name="apply_tds">টিডিএস (আয়কর) প্রয়োগ</string>
+    <string name="apply_vds">ভিডিএস (ভ্যাট) প্রয়োগ</string>
+    <string name="tds_rate_percent">টিডিএস হার (%)</string>
+    <string name="vds_rate_percent">ভিডিএস হার (%)</string>
+    <string name="valid_tin_psr">প্রাপকের বৈধ টিআইএন ও পিএসআর রয়েছে</string>
+    <string name="no_tin_warning" formatted="false">টিআইএন/পিএসআর না থাকলে আয়কর আইন ২০২৩ অনুযায়ী টিডিএস ৫০% বৃদ্ধি পায়।</string>
+    <string name="gross_invoice_amount">মোট বিল / চালান মূল্য</string>
+    <string name="net_payable_vendor">সরবরাহকারীকে নিট প্রদেয়</string>
+    <string name="treasury_deposit">মোট সরকারি কোষাগারে জমা</string>
+
+    <!-- History & Details -->
+    <string name="search_history_hint">নাম, করের ধরন বা নিয়ম-ভার্সন খুঁজুন…</string>
+    <string name="export_csv">সিএসভি রপ্তানি</string>
+    <string name="clear_history">সব মুছুন</string>
+    <string name="clear_history_confirm_title">হিসাবের ইতিহাস মুছে ফেলবেন?</string>
+    <string name="clear_history_confirm_msg">এটি আপনার ডিভাইসে সংরক্ষিত সকল হিসাব স্থায়ীভাবে মুছে ফেলবে।</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="rename">নাম পরিবর্তন</string>
+    <string name="duplicate">ডুপ্লিকেট</string>
+    <string name="recalculate">পুনঃগণনা</string>
+    <string name="delete">মুছুন</string>
+    <string name="calculation_details">হিসাবের বিস্তারিত</string>
+    <string name="tax_rule_details">কর নিয়মের বিস্তারিত</string>
+    <string name="check_rule_updates">আপডেট যাচাই</string>
+    <string name="rollback_version">সক্রিয় / রোলব্যাক</string>
+
+    <!-- Settings / About / Privacy -->
+    <string name="language_setting">ভাষা</string>
+    <string name="theme_setting">থিম</string>
+    <string name="theme_system">সিস্টেম</string>
+    <string name="theme_light">লাইট</string>
+    <string name="theme_dark">ডার্ক</string>
+    <string name="number_format_setting">সংখ্যা বিন্যাস</string>
+    <string name="format_south_asian">দক্ষিণ এশীয় (১২,৫০,০০০)</string>
+    <string name="format_international">আন্তর্জাতিক (১,২৫০,০০০)</string>
+    <string name="default_country_setting">ডিফল্ট দেশ</string>
+    <string name="default_tax_year_setting">ডিফল্ট করবর্ষ</string>
+    <string name="default_currency_setting">ডিফল্ট মুদ্রা</string>
+    <string name="about_title">টেক্স ক্যালকুলেটর সম্পর্কে</string>
+    <string name="privacy_disclaimer_title">গোপনীয়তা ও দাবিত্যাগ</string>
+    <string name="invalid_number_error">সঠিক অ-ঋণাত্মক সংখ্যা লিখুন।</string>
+    <string name="invalid_rate_error" formatted="false">হার ০% থেকে ১০০% এর মধ্যে হতে হবে।</string>
+    <string name="acknowledge_return">স্বীকার করুন ও ফিরে যান</string>
+</resources>

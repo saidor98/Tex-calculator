@@ -1,0 +1,30 @@
+package com.texcalculator.app.ui.navigation
+
+object TexRoutes {
+    const val SPLASH = "splash"
+    const val ONBOARDING = "onboarding"
+    const val LANGUAGE = "language"
+    const val COUNTRY = "country"
+    const val TAX_YEAR = "tax_year"
+    const val HOME = "home"
+    const val CATEGORIES = "categories"
+    const val INCOME_TAX_INPUT = "income_tax_input"
+    const val INCOME_TAX_RESULT = "income_tax_result"
+    const val BRACKET_BREAKDOWN = "bracket_breakdown"
+    const val VAT = "vat"
+    const val GST = "gst"
+    const val INCLUSIVE_EXCLUSIVE = "inclusive_exclusive"
+    const val BUSINESS_TAX = "business_tax"
+    const val SALES_TAX = "sales_tax"
+    const val WITHHOLDING_TAX = "withholding_tax"
+    const val HISTORY = "history"
+    const val SAVED = "saved"
+    const val CALCULATION_DETAILS = "calculation_details/{id}"
+    const val RULE_DETAILS = "rule_details/{rulePackId}"
+    const val SETTINGS = "settings"
+    const val ABOUT = "about"
+    const val PRIVACY = "privacy"
+
+    fun calculationDetails(id: Long) = "calculation_details/$id"
+    fun ruleDetails(rulePackId: String) = "rule_details/$rulePackId"
+}
